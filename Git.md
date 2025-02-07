@@ -1,3 +1,11 @@
+# Creating an issue.
+To create an issue, navigate to the issues table in the repository.
+You can then create a new issue by pressing the green button on the right hand side of the page.
+Add a title to the issue (and optional tags, assignees etc) and hit enter or the green button on the bottom of the page!
+
+Once you click into the newly created issue youll be able to create a branch or edit the issues details.
+
+
 # Git branching 
 When yous go to start on one of the issues on GitHub, make sure you create a branch and checkout locally (in your IDE, eclipse, vscode etc ..) by clicking the "create a branch" button on the issues page, and then copy and pasting the text into the IDEs terminal that appears after you click the Green Create branch button. (With the "checkout locally setting" on)
 
