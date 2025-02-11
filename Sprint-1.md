@@ -3,6 +3,7 @@
 
 This document includes reports for **Sprint Planning, Sprint Review, and Sprint Retrospective**.
 
+---
 
 ## Sprint Planning
 For this sprint, we have selected the following user stories:
