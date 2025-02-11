@@ -1,9 +1,16 @@
+## Sprint Duration
+**2025/02/03 - 2025/02/17**  
+
+This document includes reports for **Sprint Planning, Sprint Review, and Sprint Retrospective**.
+
+
 ## Sprint Planning
 For this sprint, we have selected the following user stories:
 ...
 
 ### User Story 1 - Task 1
 Description: [Brief explanation of the user story and what it aims to achieve.]
+
 Estimated Effort: [Story points or time estimate.]
 Acceptance Criteria:
 [List the criteria that define the successful implementation of the task.]
