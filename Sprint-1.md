@@ -38,7 +38,7 @@ During this sprint, we worked on the following aspects:
 ### What went well in this sprint? (Successes)
 * [List aspects that were well-executed and contributed to a smooth workflow.]
 * [Mention improvements in team coordination and development processes.]
-* ### What went wrong in this sprint? (Challenges)
+### What went wrong in this sprint? (Challenges)
 * [Identify areas where the sprint faced difficulties, such as delays, blockers, or miscommunication.]
 ### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
 * [Propose actionable improvements for better sprint execution.]
