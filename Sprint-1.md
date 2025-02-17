@@ -224,13 +224,13 @@ Additional Game Features: Features like splitting pairs, insurance bets, and sid
 
 ### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
 We were thinking of these:  
-* Implement unit tests for core functions (e.g., hand comparison, scoring).
-* Establish a solid project structure (classes, deck storage, hand management).
-* Establish a solid basis of what method and what functionality should be in which class exactly.
-* Use Gradle/Maven for Automation & Dependency Management.
-* Add rules to the game.
-* Improve better code documentation and readability.
-* Allow players to place bets at the start of a round.
+* Implement unit tests for core functions (e.g., hand comparison, scoring). (LOW PRIORITY)
+* Establish a solid project structure (classes, deck storage, hand management). (HIGH PRIORITY)
+* Establish a solid basis of what method and what functionality should be in which class exactly. (HIGH PRIORITY)
+* Use Gradle/Maven for Automation & Dependency Management. (LOW PRIORITY)
+* Add rules to the game. (LOW PRIORITY)
+* Improve better code documentation and readability. (HIGH PRIORITY)
+* Allow players to place bets at the start of a round. (LOW PRIORITY)
 
 
 ## About daily meetings..
