@@ -7,7 +7,7 @@ This document includes reports for **Sprint Planning, Sprint Review, and Sprint 
 
 ## Sprint Planning
 For this sprint, we have selected the following user stories:
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/35
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/35  
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/39
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/17
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/26
