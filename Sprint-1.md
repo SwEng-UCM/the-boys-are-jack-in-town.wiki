@@ -160,10 +160,12 @@ Product Owner: Kate managed the backlog, ensuring that user stories aligned with
 Scrum Master: Hanna facilitated daily stand-ups and helped the team stay on track with Agile methodologies.  
 Additionally, we set up an iterative development board to track progress efficiently. The team was briefed on how to use it, including creating issues, assigning tasks, and managing sprint goals.  
 
-**Progress on User Stories**
+  
+**Progress on User Stories**  
 We successfully defined and assigned user stories for our first sprint. Key functionalities were planned and distributed among team members by the Scrum Master, ensuring balanced workload distribution.
+  
 
-**Implemented Features**
+**Implemented Features**  
 This sprint focused on implementing core Blackjack functionality, including:
   
 Deck Management: Implemented a standard 52-card deck with proper shuffling.
@@ -176,16 +178,17 @@ Hands are displayed in a readable format.
 Game Flow & Control:  
 Implemented basic game logic, including score calculation and determining the winner.
 Players can choose to quit or restart the game as needed.
+  
 
-**Challenges & Resolutions**
+**Challenges & Resolutions**  
 We encountered a few hurdles during development:  
 
 Handling Aces in Score Calculation: Initially, Aces were treated as 11 by default, which often resulted in immediate busts. We refined the logic to dynamically adjust their value to 1 or 11 based on the hand’s total score.  
 Collaboration & Workflow Management: Since this was our first sprint, some team members needed guidance on working with Git effectively. Finn, as the Git Expert, provided a quick tutorial on best practices.   
 Some team members also have very limited experience with Java, which limited the tasks they could take on. We found allowing them to take on the majority of the research for our project was very beneficial.  
 
-
-**Pending Tasks & Future Improvements**
+  
+**Pending Tasks & Future Improvements**  
 Implementing More Game Actions: Players currently receive cards, but hitting, standing, and doubling down are yet to be finalized.  
 Dealer Behavior: The Dealer's decision-making process (e.g., hitting until reaching 17) still needs to be implemented.  
 Game UI Improvements: Currently, the game runs in a basic text format. We plan to refine how information is displayed for better readability.  
