@@ -197,17 +197,43 @@ Additional Game Features: Features like splitting pairs, insurance bets, and sid
 ---
 
 ## Sprint Retrospective
+
 ### What went well in this sprint? (Successes)
-* [List aspects that were well-executed and contributed to a smooth workflow.]
-* [Mention improvements in team coordination and development processes.]
+
+**Successful Implementation of Core Features:**  
+* We implemented fundamental Blackjack mechanics, including drawing, dealing, and comparing hands as planned.
+* Players can now interact with the game using terminal commands.
+
+**Effective Team Collaboration:**
+* The team effectively distributed tasks and followed Agile methodologies.
+* Our daily stand-ups and iterative planning helped maintain progress.
+* Now everyone understands the basics of git and also the importance of creating and merging branches based on their functionalities.  
+
+**Code Structure & Project Setup:**
+* Established a clear and modular project structure corresponding to the MVC principles.
+* Defined core class structures for scalability.
+
 ### What went wrong in this sprint? (Challenges)
-* [Identify areas where the sprint faced difficulties, such as delays, blockers, or miscommunication.]
+**Lack of Experience with Java:**  
+* Some team members were new to Java, slowing development.
+* Solution: They focused on research.  
+
+**Merge Conflicts & Git Issues:  **
+* We encountered several merge conflicts due to simultaneous editing.
+* Finn, as the Git Expert, guided the team through proper branch management.
+
 ### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
-* [Propose actionable improvements for better sprint execution.]
-* [Suggest adjustments in planning, collaboration, or development practices.]
+We were thinking of these:  
+* Implement unit tests for core functions (e.g., hand comparison, scoring).
+* Establish a solid project structure (classes, deck storage, hand management).
+* Establish a solid basis of what method and what functionality should be in which class exactly.
+* Use Gradle/Maven for Automation & Dependency Management.
+* Add rules to the game.
+* Improve better code documentation and readability.
+* Allow players to place bets at the start of a round.
 
 
-## In todays meeting..
+## About daily meetings..
 + We discussed the roles each team member would play going forward.
 + We set up our itterative development plan and set goals for next weeks meeting.
 + We gathered all necessary documents and organised them into one place, visible through the repos "Read me"
