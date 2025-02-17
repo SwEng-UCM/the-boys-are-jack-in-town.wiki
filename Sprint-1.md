@@ -6,29 +6,29 @@ This document includes reports for **Sprint Planning, Sprint Review, and Sprint 
 ---
 
 ## Sprint Planning
-For this sprint, we have selected the following user stories:
+For this sprint, we have selected the following user stories:  
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/35  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/39
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/17
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/26
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/16
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/15
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/14
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/27
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/25
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/28
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/24
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/13
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/18
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/12
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/11
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/10
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/40
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/39  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/17  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/26  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/16  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/15  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/14  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/27  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/25  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/28  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/24  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/13  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/18  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/12  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/11  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/10  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/40  
 
-### User Story 1 -  Terminate Game
-Description: As a user, I want to be able to quit the game, aka terminate.
-Estimated Effort: 1 hour
-Acceptance Criteria:
+### User Story 1 -  Terminate Game  
+Description: As a user, I want to be able to quit the game, aka terminate.  
+Estimated Effort: 1 hour  
+Acceptance Criteria:  
 * The game should have a command or option to exit.
 * The game should close gracefully without errors.
 * Any necessary cleanup should be performed upon termination.
