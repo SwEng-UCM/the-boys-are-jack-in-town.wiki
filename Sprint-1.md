@@ -34,8 +34,8 @@ Acceptance Criteria:
 * Any necessary cleanup should be performed upon termination.
 
 ### User Story 2 - Compare Hands
-Description: I want to compare the player's and dealer’s hands so that a winner is determined.
-Estimated Effort: 2 hours
+Description: I want to compare the player's and dealer’s hands so that a winner is determined.  
+Estimated Effort: 2 hours  
 Acceptance Criteria:
 * The game should evaluate both hands.
 * The winner should be determined based on game rules.
