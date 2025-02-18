@@ -6,7 +6,10 @@ This document includes reports for **Sprint Planning, Sprint Review, and Sprint 
 ---
 
 ## Sprint Planning
-For this sprint, we have selected the following user stories:  
+
+- I want to reveal the dealer's hidden card game at the appropriate moment so that the games follows standard blackjack rules.
+
+ 
 
 
 ---
