@@ -4,6 +4,6 @@
 + We will keep track of the projects progress 📈 
 + Document all minutes from the biweekly sprints 🗒️ 
 + Detail the tasks that are being done past, present and future 😎 
-+ Research and brainstorm ideas for futures 🧠 
++ Research and brainstorm ideas for future features 🧠 
 
 
