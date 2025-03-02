@@ -74,6 +74,13 @@ We successfully completed and closed all the selected user stories for this spri
 * Log in page so every player can follow their achievements. For that, integrating a database using SQL.
 * Betting system.
 
+---
+
+**Class diagram for blackjack as Console game: (Sprint1)**  
+![Sprint 1 Class Diagram](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/main/doc%20pics/sprint1_classdiagram.png)  
+
+**Class diagram for blackjack as Console game: (Sprint1)**  
+![Sprint 2 Class Diagram](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/main/doc%20pics/sprint2_classdiagram.png)  
 
 ---
 
