@@ -3,11 +3,11 @@
 
 This document includes reports for **Sprint Planning, Sprint Review, and Sprint Retrospective**.
 ---
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/48
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/70
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/50
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/49
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/52
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/48  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/70  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/50  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/49  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/52  
 
 ### User Story 1 - Reveal Dealer's Hidden Card  
 Description: I want to reveal the dealer's hidden card at the appropriate moment so that the game follows standard blackjack rules.  
@@ -50,11 +50,6 @@ Estimated Effort: 30 minutes
 Acceptance Criteria:
 * Code is well-documented and follows standard commenting practices.
 
-
-## Sprint Planning
-
-- As a developer, I want to reveal the dealer's hidden card game at the appropriate moment so that the games follows standard blackjack rules.
- 
 ---
 
 
