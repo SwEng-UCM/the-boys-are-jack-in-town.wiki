@@ -15,8 +15,8 @@ For example
 **Betting System Design**
 
 In this version of Blackjack, players can bet either:
-	1.	Traditional Money (Chips)
-	2.	Unorthodox Items (e.g., House, Marriage, Soul)
+	1.Traditional Money (Chips)
+	2.Unorthodox Items (e.g., House, Marriage, Soul)
 Each item has an equivalent monetary value, making the game fun and strategic.
 
 1. Player Bankroll (Balance) and Item Betting
