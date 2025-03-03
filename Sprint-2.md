@@ -96,6 +96,7 @@ We successfully completed and closed all the selected user stories for this spri
 * We want to add languages to the game.
 * Log in page so every player can follow their achievements. For that, integrating a database using SQL.
 * Betting system.
+* Dealer being able to be another person in order for two people to play.
 
 ## About daily meetings..
 We discussed the roles each team member would play going forward.  
