@@ -3,6 +3,11 @@ To create an issue, navigate to the issues table in the repository.
 You can then create a new issue by pressing the green button on the right hand side of the page.
 Add a title to the issue (and optional tags, assignees etc) and hit enter or the green button on the bottom of the page!
 
+### Important !!
+When naming your branch, follow the convention of : <your_name>/#<issue_number><branch_name>
+## For example DwayneJohnson/#420-git-branching
+This will make navigating the repository easier going forward ;)
+
 Once you click into the newly created issue youll be able to create a branch or edit the issues details.
 
 
