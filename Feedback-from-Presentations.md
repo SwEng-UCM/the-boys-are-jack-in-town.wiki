@@ -1,4 +1,5 @@
-Sprint 1:
+**Sprint 1:**
+
 Demo of the game, working well.
 Great progress in the plain game 
 Going forward 
@@ -13,8 +14,10 @@ Feedback
 - Kate fast, finn was calm and looking at everyone (great!!!)
 - Sprint goal in one sentence, of the current sprint and of the following sprint
 
-Sprint 2:
+**Sprint 2:**
+
 Much better!
+
 Speed: slow down and say less!
 Seperate the Sprint Review and Retrospective and label them correctly
 Have a single summarizing sentence for the previous and current sprint (sprint goal)
