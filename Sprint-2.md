@@ -94,7 +94,7 @@ We successfully completed and closed all the selected user stories for this spri
 
 ### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
 * We want to add languages to the game.
-* Log in page so every player can follow their achievements. For that, integrating a database using SQL.
+* Every player can follow their achievements. For that, integrating a database using SQL.
 * Betting system.
 * Dealer being able to be another person in order for two people to play.
 
