@@ -1,11 +1,15 @@
-2025/03/04 - 2025/03/18
+**2025/03/04 - 2025/03/18**
 
 This document includes reports for Sprint Planning, Sprint Review, and Sprint Retrospective.
 
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/81
+
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/78
+
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/69
+
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/75
+
 
 User Story 1 - As a player, I want to be able to play as the dealer #75
 
