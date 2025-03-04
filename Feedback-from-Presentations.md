@@ -19,5 +19,7 @@ Feedback
 Much better!
 
 Speed: slow down and say less!
+
 Seperate the Sprint Review and Retrospective and label them correctly
+
 Have a single summarizing sentence for the previous and current sprint (sprint goal)
