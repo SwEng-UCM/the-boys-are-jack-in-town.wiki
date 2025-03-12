@@ -1,4 +1,4 @@
-**HOW TO MAKE A DATABASE WORK ON YOUR LOCAL COMPUTER**  
+# **HOW TO MAKE A DATABASE WORK ON YOUR LOCAL COMPUTER**  
 
 First download the MySQL workbench: https://dev.mysql.com/downloads/workbench/ 
 (when you sign up please have a password that you wouldn't mind someone else seeing like john.john123, you'll understand later)
