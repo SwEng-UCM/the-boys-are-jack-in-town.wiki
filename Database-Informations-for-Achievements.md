@@ -5,10 +5,10 @@ First download the MySQL workbench: https://dev.mysql.com/downloads/workbench/
 Then go into your localhost.  
 
 Then create a Schema (this is the database basically):  
-![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/main/doc%20pics/sprint1_classdiagram.png)  
+![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/hannaszalai/%2377-database/doc%20pics/database.jpg)  
 
 Then create a new query like this: (and press that lightning icon)
-![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/main/doc%20pics/sprint1_classdiagram.png)  
+![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/hannaszalai/%2377-database/doc%20pics/db2.jpg)  
 
 Now your database is ready, if I or anyone would modify the query we MUST have the latest version here:
 
