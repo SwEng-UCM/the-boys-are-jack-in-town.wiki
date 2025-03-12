@@ -1,3 +1,40 @@
+**HOW TO MAKE A DATABASE WORK ON YOUR LOCAL COMPUTER**  
+
+First download the MySQL workbench: https://dev.mysql.com/downloads/workbench/ 
+ 
+Then go into your localhost.  
+
+Then create a Schema (this is the database basically):  
+![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/main/doc%20pics/sprint1_classdiagram.png)  
+
+Then create a new query like this: (and press that lightning icon)
+![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/main/doc%20pics/sprint1_classdiagram.png)  
+
+Now your database is ready, if I or anyone would modify the query we MUST have the latest version here:
+
+''
+use blackjack;
+
+CREATE TABLE users (
+    user_id        INT PRIMARY KEY AUTO_INCREMENT
+);
+
+CREATE TABLE achievements (
+    achievement_id INT PRIMARY KEY AUTO_INCREMENT,
+    name           VARCHAR(100) UNIQUE NOT NULL,
+    description    TEXT NOT NULL
+);
+
+CREATE TABLE user_achievements (
+    user_id        INT NOT NULL,
+    achievement_id INT NOT NULL,
+    PRIMARY KEY (user_id, achievement_id),
+    FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE,
+    FOREIGN KEY (achievement_id) REFERENCES achievements(achievement_id) ON DELETE CASCADE
+);
+''
+---
+
 Achievement Category ideas:
 Basic Progression (Milestones)
 
