@@ -5,7 +5,7 @@ First download the MySQL workbench: https://dev.mysql.com/downloads/workbench/
 
 Then go into your localhost.  
 
-Then create a Schema (this is the database basically):  
+Then create a Schema under the name blackjack (this is the database basically):  
 ![pic](https://github.com/SwEng-UCM/the-boys-are-jack-in-town/blob/hannaszalai/%2377-database/doc%20pics/database.jpg)  
 
 Then create a new query like this: (and press that lightning icon)
