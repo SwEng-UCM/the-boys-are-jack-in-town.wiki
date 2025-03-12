@@ -12,7 +12,7 @@ Then create a new query like this: (and press that lightning icon)
 
 Now your database is ready, if I or anyone would modify the query we MUST have the latest version here:
 
-''
+```sql
 use blackjack;
 
 CREATE TABLE users (
@@ -32,7 +32,9 @@ CREATE TABLE user_achievements (
     FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE,
     FOREIGN KEY (achievement_id) REFERENCES achievements(achievement_id) ON DELETE CASCADE
 );
-''
+```
+
+
 ---
 
 Achievement Category ideas:
