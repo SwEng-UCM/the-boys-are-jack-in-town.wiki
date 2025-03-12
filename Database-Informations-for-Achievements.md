@@ -1,7 +1,8 @@
 **HOW TO MAKE A DATABASE WORK ON YOUR LOCAL COMPUTER**  
 
 First download the MySQL workbench: https://dev.mysql.com/downloads/workbench/ 
- 
+(when you sign up please have a password that you wouldn't mind someone else seeing like john.john123, you'll understand later)
+
 Then go into your localhost.  
 
 Then create a Schema (this is the database basically):  
@@ -34,7 +35,30 @@ CREATE TABLE user_achievements (
 );
 ```
 
+This class connects the database to our java project but if we don't want to pay (I know we don't) then we can only use it locally. Which means every time we make a change the others won't get notified and they won't have the latest version of our database.
+Another thing is that every time you connect to your database you need to insert YOUR password. That's why I said have a simple one because you'll probably forget to delete it after a commit and the entire team will see your password.
 
+```java
+package main;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+
+/*
+ * Class for establishing a connection to the database.
+ */
+public class DatabaseConnection {    
+    public static Connection getConnection() throws SQLException {
+        try {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            return DriverManager.getConnection("jdbc:mysql://localhost:3306/blackjack", "root", "");
+        } catch (ClassNotFoundException e) {
+            throw new SQLException("Driver not found", e);
+        }
+    }
+}
+```
 ---
 
 Achievement Category ideas:
