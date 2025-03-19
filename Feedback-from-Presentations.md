@@ -23,3 +23,17 @@ Speed: slow down and say less!
 Seperate the Sprint Review and Retrospective and label them correctly
 
 Have a single summarizing sentence for the previous and current sprint (sprint goal)
+
+**Sprint 3**
+
+- Demo small and fast
+
+- Good colors, change text a bit for better visualization 
+
+- Maybe show a video of the demo instead of debugging again 
+
+- Why did you have your tablet if you do not use it, could be an obstacle between the audience and you 
+
+- Try to stay with us, with the audience 
+
+- Hannah was looking at the computer not the audience nor the screen
