@@ -17,7 +17,8 @@ Now your database is ready, if I or anyone would modify the query we MUST have t
 use blackjack;
 
 CREATE TABLE users (
-    user_id        INT PRIMARY KEY AUTO_INCREMENT
+    user_id        INT PRIMARY KEY AUTO_INCREMENT,
+    wins           INT DEFAULT 0
 );
 
 CREATE TABLE achievements (
