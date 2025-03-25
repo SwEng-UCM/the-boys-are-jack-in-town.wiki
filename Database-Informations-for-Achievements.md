@@ -18,7 +18,7 @@ use blackjack;
 
 CREATE TABLE users (
     user_id        INT PRIMARY KEY AUTO_INCREMENT,
-    wins           INT DEFAULT 0
+    user_wins           INT DEFAULT 0
 );
 
 CREATE TABLE achievements (
