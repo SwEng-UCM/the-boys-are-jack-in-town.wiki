@@ -46,34 +46,42 @@ Acceptance Criteria:
 ## **Sprint Review**
 
 **Progress on User Stories**  
-This sprint focused heavily on multiplayer functionality, both local and networked, which consumed a large portion of the development time. While we achieved less overall compared to the previous sprints, the complexity of the multiplayer system justified the slower pace.
-We began the initial design for the multiplayer feature early in the sprint. However, during development, the instructor introduced new mandatory requirements, which shifted our priorities temporarily. Despite this, Kate successfully implemented the multiplayer feature and is waiting for testing using Java sockets. The local multiplayer feature is now fully functional and marks a major technical milestone.
+This sprint focused heavily on multiplayer functionality, both local and networked, which consumed a large portion of the development time. While we achieved less overall compared to the previous sprints, the complexity of the multiplayer system justified the slower pace.  
+We began the initial design for the multiplayer feature early in the sprint. However, during development, the instructor introduced new mandatory requirements, which shifted our priorities temporarily. Despite this, we successfully implemented the multiplayer feature and is waiting for testing using Java sockets. The local multiplayer feature is now fully functional and marks a major technical milestone.  
 Several smaller stories were also completed:
 * We improved the GUI, making it larger and more user-friendly.
 * We fixed a bug where special card text would overwrite game text, improving the overall user experience.
 * The game now correctly resets bets after each round and ends when a player or the dealer runs out of money.
 
 **Implemented Features**  
-Local Multiplayer Support – Multiple players can now play from the same computer.
-Improved GUI – Interface is now larger and easier to interact with.
-Betting Reset & Game Termination – The game logic now handles edge cases like players running out of money.
-Special Card Text Bug Fix – Cleaned up display logic to prevent UI overlap.
+* Local Multiplayer Support – Multiple players can now play from the same computer.
+* Improved GUI – Interface is now larger and easier to interact with.
+* Betting Reset & Game Termination – The game logic now handles edge cases like players running out of money.
+* Special Card Text Bug Fix – Cleaned up display logic to prevent UI overlap.
 
 **Challenges & Resolutions**  
-  
-**Pending Tasks & Future Improvements**  
+* **Time-Consuming Multiplayer Work** – The multiplayer system required significant planning, testing, and iteration. Although it slowed other developments, it lays the foundation for a better gaming experience moving forward.
+* **Mid-Sprint Requirement Changes** – Teacher-imposed requirements disrupted initial plans, but the team adapted quickly.
+* **Lower Overall Output** – Less was accomplished than in the previous sprints due to the heavy focus on backend multiplayer logic.
 
+**Pending Tasks & Future Improvements**  
+#TODO
 ---
 
 ## Sprint Retrospective
 ### What went well in this sprint? (Successes)
+* We took the initiative to start the multiplayer feature early and adapted quickly when the sprint priorities changed, showing strong ownership.
+* Daily meetings helped us stay in sync when the teacher introduced new requirements mid-sprint.
 
-### What went wrong in this sprint? (Challenges)
-
+### What went wrong in this sprint? (Challenges)  
+* Overall team output was lower than in the previous sprint.
+* Some members didn’t contribute as much outside of meetings, leading to uneven task distribution.
 
 ### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
-
+* Encourage more communication outside of meetings, especially for pair programming or feature debugging.
+* Encourage team building activities outside of development.
 
 ## About daily meetings..
+#TODO
  
 
