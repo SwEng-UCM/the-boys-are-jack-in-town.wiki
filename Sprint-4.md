@@ -40,6 +40,13 @@ Acceptance Criteria:
 * Bets from the previous round do not persist into the next round.
 * Player and dealer balances are accurately checked after each round.
 * The game ends and displays a message when a player or dealer runs out of funds.
+
+### User Story 5 - As a player I want to pause the game when I need a break or get interrupted.   
+Description: 
+Estimated Effort: 1 hours  
+Acceptance Criteria:
+
+
 ---
 
 
