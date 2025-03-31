@@ -7,6 +7,7 @@ https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/104
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/84  
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/96  
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/80  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/126  
 
 
 ### User Story 1 -  As a user, I want to be able to play multiplayer at the same computer.  
