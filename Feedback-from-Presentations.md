@@ -37,3 +37,7 @@ Have a single summarizing sentence for the previous and current sprint (sprint g
 - Try to stay with us, with the audience 
 
 - Hannah was looking at the computer not the audience nor the screen
+
+**Sprint 4**
+
+- Take a video instead of a live demo
