@@ -111,10 +111,9 @@ Several smaller stories were also completed:
 * **Lower Overall Output** – A bit less was accomplished than in the previous sprints due to the heavy focus on backend multiplayer logic.
 
 **Pending Tasks & Future Improvements**  
-#TODO
 * Enable network multiplayer via sockets (in testing phase).
 * Begin to refactor code adhering to MVC principles.
-#TODO MORE
+* Begin to implement all the new functionalities.
 ---
 
 ## Sprint Retrospective
@@ -132,6 +131,7 @@ Several smaller stories were also completed:
 * Encourage team building activities outside of development.
 
 ## About daily meetings..
-#TODO
+We discussed the roles each team member would play going forward.
+We set up our iterative development plan and set goals for the next sprint.
  
 
