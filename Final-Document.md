@@ -1,2 +1,4 @@
-The Boys Are Jack In Town.
-I have started. I will copy and paste here about What I have done so far.
+			The Boys Are Jack In Town
+Welcome to the official documentation for BlackJack 2.0, a software engineering group project developed by Finn Farell, Hanna Szalai, Kate O’Reilly, Haroun Riahi, David Jimenez and Emre Eryılmaz at Universidad Complutense de Madrid as part of the Software Engineering course. This document serves as a central hub for all project-related information, including sprint planning, development progress, technical documentation, and design decisions. The goal of this document is to design and develop a modern, feature-rich Blackjack game with a clean user interface, expandable architecture, and enhanced gameplay mechanics that go beyond traditional rules. The roles and responsibilities are Emre Eryilmaz as Document Lead, Finn Farell for Scrum Master, Haroun Riahi as Team Advocate, ………….
+As the project continued, in every week at least one feature has been added to the code from our team member. For each Sprint, everybody would take some work and do it together or individually. The topics that Modular Game Design, Custom UI, Smart AI, Achievement System, Betting Mechanics, Wild Card Variants, Unıt Testing. For each feature, we worked on Sprints. 
+1st Sprint: 
