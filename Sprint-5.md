@@ -2,13 +2,61 @@
 **2025/04/01 - 2025/04/22**
 ---
 This document includes reports for **Sprint Planning, Sprint Review, and Sprint Retrospective**.  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/134  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/132  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/131  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/102  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/79  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/130  
 
 
-
-### User Story 1 -  
-Description:   
-Estimated Effort:  
+### User Story 1 - As a player, I want to be able to play as the dealer  
+Description: Allows players to take on the role of the dealer and experience gameplay from the dealer’s perspective.  
+Estimated Effort: 3 hours  
 Acceptance Criteria:
+* Player-dealer actions are clearly labeled.
+* Dealer logic is correctly implemented for the player.
+* Wins/losses are tracked and displayed visually.
+
+### User Story 2 - As a player, I want to save/load the game  
+Description: Implements save and load functionality allowing users to resume their sessions.   
+Estimated Effort: 2 hours  
+Acceptance Criteria:
+* Players can save progress at any time.
+* Game state is restored exactly on load.
+* Game behaves normally after load.
+
+### User Story 3 - As a player I want to be able to undo my last move  
+Description: Adds a feature to reverse the most recent player action to improve flexibility.  
+Estimated Effort: 2 hours  
+Acceptance Criteria:
+* Player can undo one move per turn.
+* Game state is rolled back correctly.
+* Undo does not cause inconsistencies.
+
+### User Story 4 - As a player, I want to hear sound effects during the game
+Description: Enhances player experience by playing sound effects during events like card draw, wins, losses, etc.  
+Estimated Effort: 1 hours  
+Acceptance Criteria:
+* Sounds are triggered for key actions.
+* No audio bugs or overlaps occur.
+* Sound can be muted via settings.
+
+### User Story 5 - Save / Load with new Main  
+Description: Refactors the save/load logic to integrate with the redesigned Main game structure.   
+Estimated Effort: 2 hours  
+Acceptance Criteria:
+* Works with updated UI layout.
+* No regression in save/load behavior.
+
+### User Story 6 - As a developer, I want to create a new UI window for the achievements.  
+Description: Adds a dedicated window to view unlocked achievements and player progress.  
+Estimated Effort: 2 hours  
+Acceptance Criteria:
+* Window lists achievements clearly.
+* Unlocked/locked status is visually distinct.
+* UI integrates smoothly with main menu/game.
+
 
 ---
 
@@ -16,33 +64,35 @@ Acceptance Criteria:
 ## **Sprint Review**
 
 **Progress on User Stories**  
+* Players can now play as the dealer, bringing a new gameplay perspective.
+* Save/load functionality was refactored and works with the new Main class structure.
+* Undo feature implemented successfully, allowing single-step rollbacks.
+* Sound effects were added for actions like wins, losses, and card draws.
+* A new Achievements window was built and connected to the game UI.
+* Improved visual design of the Achievements window (badges, animations).
+
 
 **Challenges & Resolutions**  
+* Undo Logic Complexity: Rolling back game state without breaking the logic proved challenging. We solved it by saving deep copies of the state before each move.
+* Audio Syncing: Sound effects had to be carefully timed to avoid overlap and jitter. We resolved this with an audio manager.
+* UI Integration with Save/Load: Updating the Main class required decoupling logic from UI elements. This was handled through controller refactoring.
 
 **Pending Tasks & Future Improvements**  
-
+* Finalise network multiplayer implementation.
+* Finish the Final Team Document.
+* Refactor every instance of the code to adhere to MVC principles.
 ---
 
 ## Sprint Retrospective
 ### What went well in this sprint? (Successes)
+* Clear task ownership: Each member took clear responsibility for their assigned user stories, which helped reduce confusion and overlapping work.
+* Code quality and reviews: We saw more frequent use of pull request reviews and constructive comments, which helped us catch bugs early.
 
 ### What went wrong in this sprint? (Challenges)  
-
+* Limited engagement outside meetings: A few members didn’t contribute as much outside of class, which made collaboration harder at times.
 
 ### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
-
+* Encourage more active involvement: Everyone is expected to contribute regularly, even if their tasks are complete
 
 ## About daily meetings..
- 
-
-
-
-As a player I want to be able to undo my last move #131
-
-As a player, I want to be able to choose the difficulty setting of my AI dealer #130
-
-As a user, I want to be able to play multiplayer with friends using Java sockets. #106
-
-As a player, I want to save/load the game. #102
-
-As a developer, I want to create a new UI window for the achivements. #79
+ We held short daily meetings to check progress, share blockers, and plan the day. They helped us stay organized and on track throughout the sprint.  
