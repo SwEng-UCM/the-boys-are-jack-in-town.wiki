@@ -57,14 +57,23 @@ Acceptance Criteria:
 * Unlocked/locked status is visually distinct.
 * UI integrates smoothly with main menu/game.
 
-
----
-
+### User Story 7 - As a player, I want to be able to play with friends using Java Sockets.
+Description:
+Implements a multiplayer mode where multiple players can connect to a host and play Blackjack together over a local network or the internet using Java Socket programming. The game state is managed by the host/server, and all connected clients receive synchronized updates.
+Estimated Effort: 8–12 hours
+Acceptance Criteria:
+* Server can be started by the host player.
+* Other players can join using the server’s IP address and port.
+* Game state is synchronized across all clients (e.g., card draws, bets, turns).
+* Player actions (Hit, Stand, Bet, etc.) are sent from client to server and processed correctly.
+* Clients receive game updates and UI reflects the current state in real-time.
+* Error handling for disconnects, timeouts, and invalid packets is in place.
+* Multiplayer option is accessible from the main menu.
+* Only the host starts the game when all players are ready.
 
 ## **Sprint Review**
 
 **Progress on User Stories**  
-* Players can now play as the dealer, bringing a new gameplay perspective.
 * Save/load functionality was refactored and works with the new Main class structure.
 * Undo feature implemented successfully, allowing single-step rollbacks.
 * Sound effects were added for actions like wins, losses, and card draws.
@@ -90,9 +99,6 @@ Acceptance Criteria:
 
 ### What went wrong in this sprint? (Challenges)  
 * Limited engagement outside meetings: A few members didn’t contribute as much outside of class, which made collaboration harder at times.
-
-### What improvements will we implement in the next sprint? (Continuous Improvement Recommendations)
-* Encourage more active involvement: Everyone is expected to contribute regularly, even if their tasks are complete
 
 ## About daily meetings..
  We held short daily meetings to check progress, share blockers, and plan the day. They helped us stay organized and on track throughout the sprint.  
