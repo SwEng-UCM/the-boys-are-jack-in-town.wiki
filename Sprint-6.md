@@ -8,6 +8,8 @@ https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/131
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/102  
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/79  
 https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/130  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/141
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/161
 
 
 ### User Story 1 - As a player, I want to be able to play as the dealer  
@@ -70,6 +72,25 @@ Acceptance Criteria:
 * Error handling for disconnects, timeouts, and invalid packets is in place.
 * Multiplayer option is accessible from the main menu.
 * Only the host starts the game when all players are ready.
+
+### User Story 8 - As a Developer, I want to create UML diagrams for our project's documentation.
+Description:
+Creating UML class, activity and sequence diagrams for the final project architecture, a selection of user stories and the design patterns used in the development of the project.
+Estimated Effort: 2-3 hours
+Acceptance Criteria:
+* UML Class diagrams for MVC architecture.
+* UML Activity and Class diagrams for a number of User Stories.
+* UML Class diagram for final project.
+
+### User Story 9 - As a Developer, I want to fix more bugs!
+Description:
+This bug fixing branch inluded assisting in the refactoring of the GUI class into 3 subclasses to clean up the BlackJackGui file, taking it from 1000+ lines of code to ~500. There were also some language bugs fixed and the load game cancel button retuning players to the menu instead of exiting the game.
+Estimated Effort: 2-3 hours
+Acceptance Criteria:
+* Comprehensive and functioning refactoring of the BlackJackGui class into sublasses.
+* Fully translated Strings throughout the game.
+* Load game cancel button returning menu.
+
 
 ## **Sprint Review**
 
