@@ -2,124 +2,182 @@
 **2025/04/22 - 2025/05/06**
 ---
 This document includes reports for **Sprint Planning, Sprint Review, and Sprint Retrospective**.  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/134  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/132  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/131  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/102  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/79  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/130  
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/141
-https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/161
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/107  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/176  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/166  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/106  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/143  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/150  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/175  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/174  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/177  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/142  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/144  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/163  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/141  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/173  
+https://github.com/SwEng-UCM/the-boys-are-jack-in-town/issues/131   
 
+### User Story – As the Scrum Master, I want to create a LICENSE for the project  
+Description: Adds a LICENSE file to define legal usage and distribution terms for the open-source project.  
+Estimated Effort: 0.5 hours  
+Acceptance Criteria:
+* LICENSE file created and committed to root directory.
+* Correct license type selected (e.g., MIT).
+* Contributors and rights clearly defined.
 
+### User Story – As a player I want to be able to undo my last hit or stand move using the Command Design Pattern  
+Description: Adds undo functionality for gameplay actions (Hit/Stand) using the Command design pattern.  
+Estimated Effort: 3 hours    
+Acceptance Criteria:
+* Hit and Stand actions are encapsulated as commands.
+* Commands can be undone with a single-step rollback.
+* Game state restores accurately and consistently.
 
-### User Story 1 - As a player, I want to be able to play as the dealer  
-Description: Allows players to take on the role of the dealer and experience gameplay from the dealer’s perspective.  
+### User Story – As a developer, I want to create Sequence Diagrams based on my main user stories  
+Description: roduces sequence diagrams for selected user stories to show object interactions.
+Estimated Effort: 3 hours   
+Acceptance Criteria:
+* Diagrams reflect implemented functionality.
+* Each diagram follows proper UML conventions.
+* Diagrams included in final project documentation.
+
+### User Story – As a developer, I want to create UML diagrams for our project's documentation  
+Description: Adds class, activity, and sequence diagrams for architectural clarity.
 Estimated Effort: 3 hours  
 Acceptance Criteria:
-* Player-dealer actions are clearly labeled.
-* Dealer logic is correctly implemented for the player.
-* Wins/losses are tracked and displayed visually.
+* UML class diagrams represent MVC structure.
+* Activity diagrams illustrate key user flows.
+* Diagrams are complete and embedded in final documents.
 
-### User Story 2 - As a player, I want to save/load the game  
-Description: Implements save and load functionality allowing users to resume their sessions.   
+### User Story – As a developer, I want to add Javadocs to every class  
+Description: Documents the codebase using JavaDoc to improve clarity and maintainability.  
+Estimated Effort: 2–3 hours  
+Acceptance Criteria:
+* All public classes and methods are documented.
+* JavaDoc syntax is correct and complete.
+* Documentation included in generated site/docs.
+
+### User Story – As a player, I want badges to visually update from grey to colorful when unlocked, so that I can feel rewarded for achievements  
+Description: Adds visual feedback for achievement progress via dynamic badge visuals.  
+Estimated Effort: 1.5 hours  
+Acceptance Criteria:
+* Locked badges display in grey.
+* Unlocked badges show in color.
+* Transition occurs instantly upon achievement.
+
+
+### User Story – As a developer I want to fix the language bugs  
+Description: Fixes bugs related to internationalization and untranslated text.  
+Estimated Effort: 1 hour  
+Acceptance Criteria:
+* All in-game strings properly translated.
+* Language persists across game sessions.
+* No missing or incorrect text in selected language.
+
+### User Story – As a developer, I want to make it so that the GUI bug in the menu is resolved  
+Description: Fixes the issue where canceling or navigating from the menu caused instability or crashes.  
+Estimated Effort: 1 hour  
+Acceptance Criteria:
+* Cancel button returns to menu screen reliably.
+* No crashes or freeze on GUI transitions.
+* Bug is reproducible and fixed in test cases.
+
+
+### User Story – As a player, I want to undo my last betting or gameplay action, so that I can recover from mistakes and improve strategy  
+Description: Adds undo for betting decisions in addition to gameplay actions.  
+Estimated Effort: 3 hours  
+Acceptance Criteria:
+* Bet amount and confirmation can be undone.
+* GUI and game state update correctly after undo.
+* Undo stack maintains action history.
+
+
+### User Story – As the scrum master, I want to create and continuously modify the main README.md and USERMANUAL.md files  
+Description: Maintains key documentation files for developers and users throughout the project.  
 Estimated Effort: 2 hours  
 Acceptance Criteria:
-* Players can save progress at any time.
-* Game state is restored exactly on load.
-* Game behaves normally after load.
+* README.md includes project overview and setup.
+* USERMANUAL.md covers controls, settings, and features.
+* Files updated alongside feature changes.
 
-### User Story 3 - As a player I want to be able to undo my last move  
-Description: Adds a feature to reverse the most recent player action to improve flexibility.  
+
+### User Story – As a developer, I want to refactor the GameState class to adhere to MVC principles  
+Description: Refactors the GameState model to remove GUI and logic handling.  
 Estimated Effort: 2 hours  
 Acceptance Criteria:
-* Player can undo one move per turn.
-* Game state is rolled back correctly.
-* Undo does not cause inconsistencies.
+* GameState holds only data, no UI logic.
+* Controllers update and access GameState.
+* Changes validated by testing.
 
-### User Story 4 - As a player, I want to hear sound effects during the game
-Description: Enhances player experience by playing sound effects during events like card draw, wins, losses, etc.  
-Estimated Effort: 1 hours  
-Acceptance Criteria:
-* Sounds are triggered for key actions.
-* No audio bugs or overlaps occur.
-* Sound can be muted via settings.
-
-### User Story 5 - Save / Load with new Main  
-Description: Refactors the save/load logic to integrate with the redesigned Main game structure.   
+### User Story – As a developer, I want to fix even more bugs!  
+Description: Ongoing bug fixes including GUI refactor, translation issues, and gameplay flow improvements.  
 Estimated Effort: 2 hours  
 Acceptance Criteria:
-* Works with updated UI layout.
-* No regression in save/load behavior.
+* GUI split into logical subclasses.
+* Cancel buttons return to menu properly.
+* Game runs smoothly in all scenarios.
 
-### User Story 6 - As a developer, I want to create a new UI window for the achievements.  
-Description: Adds a dedicated window to view unlocked achievements and player progress.  
-Estimated Effort: 2 hours  
+### User Story – As a user, I want to be able to play multiplayer with friends using Java sockets  
+Description: Implements server-client architecture for multiplayer Blackjack sessions.  
+Estimated Effort: 8–12 hours  
 Acceptance Criteria:
-* Window lists achievements clearly.
-* Unlocked/locked status is visually distinct.
-* UI integrates smoothly with main menu/game.
+* Host can launch game server.
+* Clients connect using IP/port.
+* Actions sync across clients.
+* Game state updates in real time.
 
-### User Story 7 - As a player, I want to be able to play with friends using Java Sockets.
-Description:
-Implements a multiplayer mode where multiple players can connect to a host and play Blackjack together over a local network or the internet using Java Socket programming. The game state is managed by the host/server, and all connected clients receive synchronized updates.
-Estimated Effort: 8–12 hours
+### User Story – As a developer, I want to refactor the code to adhere MVC principles for the final submission  
+Description: Finalizes architectural cleanup to meet Model-View-Controller design standards.  
+Estimated Effort: 3 hours  
 Acceptance Criteria:
-* Server can be started by the host player.
-* Other players can join using the server’s IP address and port.
-* Game state is synchronized across all clients (e.g., card draws, bets, turns).
-* Player actions (Hit, Stand, Bet, etc.) are sent from client to server and processed correctly.
-* Clients receive game updates and UI reflects the current state in real-time.
-* Error handling for disconnects, timeouts, and invalid packets is in place.
-* Multiplayer option is accessible from the main menu.
-* Only the host starts the game when all players are ready.
+* Views do not contain logic.
+* Controllers manage flow.
+* Models manage state only.
 
-### User Story 8 - As a Developer, I want to create UML diagrams for our project's documentation.
-Description:
-Creating UML class, activity and sequence diagrams for the final project architecture, a selection of user stories and the design patterns used in the development of the project.
-Estimated Effort: 2-3 hours
-Acceptance Criteria:
-* UML Class diagrams for MVC architecture.
-* UML Activity and Class diagrams for a number of User Stories.
-* UML Class diagram for final project.
 
-### User Story 9 - As a Developer, I want to fix more bugs!
-Description:
-This bug fixing branch inluded assisting in the refactoring of the GUI class into 3 subclasses to clean up the BlackJackGui file, taking it from 1000+ lines of code to ~500. There were also some language bugs fixed and the load game cancel button retuning players to the menu instead of exiting the game.
-Estimated Effort: 2-3 hours
+### User Story – As developers, we want to organise everything that will have to be done by the end of the term for our final submission  
+Description: Compiles and maintains a task list to track and manage final deliverables.  
+Estimated Effort: 1 hour  
 Acceptance Criteria:
-* Comprehensive and functioning refactoring of the BlackJackGui class into sublasses.
-* Fully translated Strings throughout the game.
-* Load game cancel button returning menu.
+* Final checklist includes all pending features/docs.
+* Responsibilities are assigned.
+* Progress is reviewed regularly.
 
 
 ## **Sprint Review**
 
 **Progress on User Stories**  
-* Save/load functionality was refactored and works with the new Main class structure.
-* Undo feature implemented successfully, allowing single-step rollbacks.
-* Sound effects were added for actions like wins, losses, and card draws.
-* A new Achievements window was built and connected to the game UI.
-* Improved visual design of the Achievements window (badges, animations).
-
+- LICENSE created for the project repository.
+- Undo feature implemented using the Command Pattern for moves and bets.
+- Sequence Diagrams and UML Diagrams created for key user stories and design patterns.
+- Full JavaDoc coverage across all classes.
+- Visual badge system implemented and animated.
+- Language translation bugs fixed.
+- GUI menu navigation bug resolved.
+- GameState refactored to comply with MVC.
+- README.md and USERMANUAL.md actively maintained and updated.
+- Initial multiplayer functionality using Java sockets (server/client setup) underway.
+- Major refactor of the GUI to enforce modular MVC architecture.
 
 **Challenges & Resolutions**  
-* Undo Logic Complexity: Rolling back game state without breaking the logic proved challenging. We solved it by saving deep copies of the state before each move.
-* Audio Syncing: Sound effects had to be carefully timed to avoid overlap and jitter. We resolved this with an audio manager.
-* UI Integration with Save/Load: Updating the Main class required decoupling logic from UI elements. This was handled through controller refactoring.
+- **Undo Functionality**: Managing full state rollback required deep copies and a hybrid use of the Command and Memento Patterns.
+- **Code Refactoring Conflicts**: Merge conflicts arose from simultaneous MVC refactoring and multiplayer implementation. Frequent branching and pull requests resolved this.
+- **Uneven Participation**: 
+  -  **One team member made zero contributions until the final day of the sprint.**
+  - This placed an unfair burden on the remaining members and compromised velocity and morale.
 
-**Pending Tasks & Future Improvements**  
-* Finalise network multiplayer implementation.
-* Finish the Final Team Document.
-* Refactor every instance of the code to adhere to MVC principles.
 ---
 
 ## Sprint Retrospective
 ### What went well in this sprint? (Successes)
-* Clear task ownership: Each member took clear responsibility for their assigned user stories, which helped reduce confusion and overlapping work.
-* Code quality and reviews: We saw more frequent use of pull request reviews and constructive comments, which helped us catch bugs early.
+The sprint featured a strong push toward final project completion, with high-quality work completed across functionality, architecture, and documentation. Most of the user stories were successfully implemented and tested.  
 
 ### What went wrong in this sprint? (Challenges)  
+- **Team imbalance**: 
+  - One member was **entirely absent** from development until the final day. 
+- This led to missed opportunities for collaboration, lack of review time, and higher pressure on the active team members.
+- Last-minute work introduced unnecessary risk and delays.
 * Limited engagement outside meetings: A few members didn’t contribute as much outside of class, which made collaboration harder at times.
 
 ## About daily meetings..
